@@ -1,0 +1,43 @@
+.app-shell {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.intro h1,
+.section-heading h2,
+.catalog-heading h2,
+.modal h2 {
+  font-family: inherit;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.intro h1 { font-size: clamp(2.25rem, 4.25vw, 4rem); }
+.section-heading h2, .catalog-heading h2, .modal h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.podium-card h3, .card-name h3 {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.app-shell :is(.intro-meta, .range-field, .podium-bottom, .card-score, .card-rank,
+  .card-stats, .card-footer, table, .calculation-summary, .detail-price, .weight-results) {
+  font-variant-numeric: tabular-nums;
+}
+
+.table-block th:not(:first-child), .table-block td:not(:first-child) { text-align: right; }
+.table-block:last-child tr:has(> :nth-child(3):last-child) > :nth-child(2) { text-align: left; }
+.table-block table, .matrix-table, .field-label, .range-field > div:first-child { font-size: .8125rem; }
+.search-field input, .select-wrap select { min-width: 0; font-size: .875rem; }
+.search-icon, .icon-button { min-width: 32px; min-height: 32px; }
+.podium-score b { font-size: 1.25rem; line-height: 1.2; }
+.card-name p, .podium-card p, .card-stats, .result-count { font-size: .75rem; }
+.app-shell :is(.card-name, .podium-card, .detail-info) svg { flex-shrink: 0; }
+
+@media (max-width: 760px) {
+  .search-field input, .select-wrap select { font-size: 1rem; }
+}

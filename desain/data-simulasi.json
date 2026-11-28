@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "data_kind": "simulasi",
+    "dataset_id": "visual-demo-v1",
+    "note": "Seluruh nama, harga, dan rating adalah fiktif untuk mockup visual. Foto merupakan ilustrasi. Data ini bukan data penelitian dan belum digunakan sebagai API."
+  },
+  "items": [
+    {
+      "id": "sim-001",
+      "name": "Studio Pangkas",
+      "price_idr": 45000,
+      "rating": 4.8,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    },
+    {
+      "id": "sim-002",
+      "name": "Ruang Cukur",
+      "price_idr": 35000,
+      "rating": 4.7,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    },
+    {
+      "id": "sim-003",
+      "name": "Atelier Rambut",
+      "price_idr": 65000,
+      "rating": 4.9,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    },
+    {
+      "id": "sim-004",
+      "name": "Titik Pangkas",
+      "price_idr": 30000,
+      "rating": 4.6,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    },
+    {
+      "id": "sim-005",
+      "name": "Sela Barber",
+      "price_idr": 50000,
+      "rating": 4.8,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    },
+    {
+      "id": "sim-006",
+      "name": "Rumah Klip",
+      "price_idr": 40000,
+      "rating": 4.7,
+      "rating_scale": 5,
+      "area": "Wilayah contoh",
+      "distance_km": null,
+      "satisfaction": null,
+      "photo_kind": "ilustrasi"
+    }
+  ]
+}

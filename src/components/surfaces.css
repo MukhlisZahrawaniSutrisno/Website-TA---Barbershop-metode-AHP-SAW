@@ -1,0 +1,121 @@
+.app-shell {
+  --paper: #fafafa;
+  --surface: #fff;
+  --ink: #18181b;
+  --muted: #57575f;
+  --rule: #d9d9db;
+  --accent: #925008;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.filter-panel, .table-block {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
+}
+
+.barber-card, .calculation-summary > div {
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.podium-card {
+  background: #f0f0ef;
+  color: var(--ink);
+  box-shadow: none;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+
+.podium-1 { border-top: 2px solid var(--accent); }
+.podium-card h3, .podium-score, .card-score b { color: var(--ink); }
+.podium-card p, .podium-bottom, .podium-bottom small,
+.podium-top svg, .card-name p, .card-score, .card-footer,
+.card-rank, .source, .result-count, .range-ends,
+.catalog-heading > span, .field-label .optional-label { color: var(--muted); }
+.rank-tag, .card-icon, .podium-icon, .detail-price, .filter-note {
+  color: var(--ink);
+  background: transparent;
+}
+.podium-1 .rank-tag { color: var(--accent); }
+.filter-note p, .card-footer svg, .section-kicker,
+.card-stats span:first-child svg, .detail-price span,
+.detail-price small, .detail-price strong { color: var(--muted); }
+.modal, .mode-tabs button.active {
+  box-shadow: none;
+  border: 1px solid var(--rule);
+}
+.primary-button { background: var(--accent); color: white; }
+.primary-button:hover { background: #743f06; }
+
+/* Let the photograph reach the edge of the introductory section. */
+.intro {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.intro-art {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  isolation: isolate;
+}
+.intro-art::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  background: inherit;
+  filter: blur(2px);
+}
+/* A shared raised surface, with tints keyed to the type of content. */
+:is(.podium-card, .barber-card, .table-block, .calculation-summary > div,
+    .filter-panel, .preset-grid button, .detail-price) {
+  --tint: #f3ece2;
+  background-image: linear-gradient(135deg, #fff 10%, var(--tint));
+  border: 1px solid #d8d3cb;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgb(36 29 19 / 8%);
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out, border-color 180ms ease-out;
+}
+.podium-card.podium-1, .preset-grid button.selected {
+  --tint: #f7e2bd;
+  border-color: var(--accent);
+}
+.podium-card.podium-2, .barber-card:nth-child(3n + 2),
+.calculation-summary > div, .table-block { --tint: #e9eef2; }
+.podium-card.podium-3, .barber-card:nth-child(3n),
+.calculation-summary > div:nth-child(2) { --tint: #e7eee7; }
+@media (hover: hover) and (pointer: fine) {
+  :is(.podium-card, .barber-card, .table-block, .calculation-summary > div,
+      .filter-panel, .preset-grid button, .detail-price):hover {
+    box-shadow: 0 6px 14px rgb(36 29 19 / 14%);
+    border-color: #ac9472;
+  }
+  .table-block tbody tr:hover td { background-color: #fff3da; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(.podium-card, .barber-card, .table-block, .calculation-summary > div,
+      .filter-panel, .preset-grid button, .detail-price):hover {
+    transform: translateY(-3px);
+  }
+}
+.shop-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #f1efed;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+.shop-photo-source {
+  display: inline-block;
+  margin-bottom: 12px;
+  text-decoration: underline;
+}

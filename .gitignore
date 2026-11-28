@@ -1,0 +1,28 @@
+# Profil dan crash dump browser sementara untuk pemeriksaan desain lokal.
+.preview*/
+**/.preview*/
+**/.qa-*/
+# Screenshot percobaan dengan viewport yang belum tervalidasi.
+/desain/preview/mobile.png
+
+# Hanya tangkapan desain yang terverifikasi; profil browser dan log tetap lokal.
+/desain/preview/*
+!/desain/preview/desktop.png
+!/desain/preview/full-desktop.png
+!/desain/preview/layar-sempit.png
+
+# Kredensial dan konfigurasi lokal tidak untuk GitHub.
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+*.log
+
+# Dependency and build output
+node_modules/
+.next/
+.vscode/
+out/
+build/
+

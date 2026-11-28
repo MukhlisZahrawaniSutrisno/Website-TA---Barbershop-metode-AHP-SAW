@@ -1,0 +1,70 @@
+.app-shell {
+  --page-gutter: clamp(16px, 4vw, 64px);
+}
+
+.topbar {
+  padding-inline: max(var(--page-gutter), calc((100% - 1360px) / 2));
+}
+
+.page-wrap {
+  width: min(calc(100% - 2 * var(--page-gutter)), 1360px);
+  padding: 24px 0 0;
+}
+
+.intro {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  padding: 0;
+  overflow: hidden;
+  background: #18181b;
+}
+.intro > :first-child {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  padding: clamp(24px, 4vw, 64px);
+}
+.intro .intro-art {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0.38;
+  pointer-events: none;
+}
+.workspace {
+  grid-template-columns: minmax(208px, 240px) minmax(0, 1fr);
+  gap: 32px;
+}
+
+.content, .table-scroll, .search-field input {
+  min-width: 0;
+}
+
+.filter-panel { padding: 20px; }
+.field-label { margin: 16px 0 8px; }
+.podium, .catalog-grid { gap: 16px; }
+.catalog-heading { margin: 40px 0 16px; }
+.barber-card { display: flex; flex-direction: column; padding: 16px; }
+.card-stats { margin-top: auto; }
+.card-head, .card-footer { width: 100%; }
+.card-name { margin: 16px 0; }
+.table-scroll { max-width: 100%; }
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .workspace { grid-template-columns: 208px minmax(0, 1fr); gap: 20px; }
+  .podium { grid-template-columns: 1fr 1fr; }
+  .podium-1 { grid-column: 1 / -1; }
+}
+
+@media (max-width: 760px) {
+  .workspace { display: block; }
+  .tabs { flex-wrap: wrap; gap: 8px 16px; overflow: visible; }
+  .tabs .weights-trigger { margin-left: 0; }
+  .intro-meta { flex-wrap: wrap; gap: 8px 16px; }
+  .filter-panel { margin-bottom: 32px; }
+  .podium { gap: 8px; }
+  .podium-card { min-height: auto; }
+}
